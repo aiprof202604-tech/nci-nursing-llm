@@ -3,10 +3,13 @@
 This repository contains the data, analysis scripts, and figure-generation
 code for the study:
 
-> Tajima, H. (2026). *When consistency stops tracking correctness: a
-> pre-deployment evaluation of large language models on a national nursing
-> licensing examination.* Manuscript submitted for publication (revised
-> October 2026; earlier title: "...a deployment-safety evaluation of...").
+> Tajima, H. (2026). When consistency stops tracking correctness: a
+> predeployment evaluation of large language models on a national nursing
+> licensing examination. *Applied Clinical Informatics*, 17, 1106–1114.
+> https://doi.org/10.1055/a-3027-1697
+
+The article was published on 23 December 2026 (manuscript
+ACI-2026-07-RA-0313; earlier title: "...a deployment-safety evaluation of...").
 
 **Revision (October 2026).** The analyses added in the revision — correlation by
 unit of analysis, calibration with Brier decomposition, tie-corrected triage AUC
@@ -204,8 +207,11 @@ If you use this dataset or code, please cite the article and this repository.
              evaluation of large language models on a national nursing
              licensing examination},
   author  = {Tajima, Hiroyuki},
+  journal = {Applied Clinical Informatics},
+  volume  = {17},
+  pages   = {1106--1114},
   year    = {2026},
-  note    = {Manuscript submitted for publication}
+  doi     = {10.1055/a-3027-1697}
 }
 ```
 

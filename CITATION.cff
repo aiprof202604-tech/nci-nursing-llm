@@ -35,8 +35,8 @@ keywords:
   - cross-lingual validation
 license: MIT
 repository-code: "https://github.com/aiprof202604-tech/nci-nursing-llm"
-version: "1.3.1"
-date-released: "2026-11-18"
+version: "1.3.2"
+date-released: "2026-12-23"
 doi: "10.5281/zenodo.19918930"
 preferred-citation:
   type: article
@@ -46,8 +46,14 @@ preferred-citation:
       affiliation: "Faculty of Nursing, Shumei University, Japan"
       orcid: "https://orcid.org/0000-0003-3817-4455"
   title: >-
-    When consistency stops tracking correctness: a pre-deployment
+    When consistency stops tracking correctness: a predeployment
     evaluation of large language models on a national nursing licensing
     examination
+  journal: "Applied Clinical Informatics"
+  volume: 17
+  start: 1106
+  end: 1114
   year: 2026
-  notes: "Manuscript submitted for publication"
+  month: 12
+  doi: "10.1055/a-3027-1697"
+  url: "https://www.thieme-connect.com/products/ejournals/html/10.1055/a-3027-1697"
